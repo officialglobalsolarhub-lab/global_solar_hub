@@ -20,41 +20,7 @@ app.innerHTML = `
   <header class="header" id="header">
     <div class="container header__inner">
       <a class="logo" href="#home" aria-label="Global Solar Hub home">
-        <span class="logo__mark" aria-hidden="true">
-          <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <linearGradient id="logoBg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
-                <stop stop-color="#14A855"/><stop offset="1" stop-color="#06532A"/>
-              </linearGradient>
-              <linearGradient id="logoSun" x1="40" y1="8" x2="56" y2="28" gradientUnits="userSpaceOnUse">
-                <stop stop-color="#FFE28A"/><stop offset="1" stop-color="#F0B429"/>
-              </linearGradient>
-              <linearGradient id="logoPanel" x1="16" y1="38" x2="40" y2="54" gradientUnits="userSpaceOnUse">
-                <stop stop-color="#7DD3FC"/><stop offset="1" stop-color="#0284C7"/>
-              </linearGradient>
-            </defs>
-            <rect width="64" height="64" rx="16" fill="url(#logoBg)"/>
-            <circle cx="27" cy="33" r="17" fill="rgba(232,245,238,0.12)" stroke="#F4FFF8" stroke-width="2"/>
-            <ellipse cx="27" cy="33" rx="7.5" ry="17" stroke="#F4FFF8" stroke-width="1.5" opacity=".95"/>
-            <path d="M11 33h32" stroke="#F4FFF8" stroke-width="1.5" stroke-linecap="round"/>
-            <path d="M12.8 25.2h28.4M12.8 40.8h28.4" stroke="#F4FFF8" stroke-width="1.25" stroke-linecap="round" opacity=".8"/>
-            <circle cx="46" cy="18" r="7.5" fill="url(#logoSun)"/>
-            <g stroke="#FFD764" stroke-width="2" stroke-linecap="round">
-              <path d="M46 6.5v2.8M46 26.7v2.8M34.5 18h2.8M54.7 18h2.8"/>
-              <path d="M37.8 9.8l2 2M52.2 24.2l2 2M52.2 9.8l-2 2M37.8 24.2l2-2"/>
-            </g>
-            <g transform="translate(17 41)">
-              <rect width="9" height="7" rx="1.2" fill="url(#logoPanel)"/>
-              <rect x="10.5" width="9" height="7" rx="1.2" fill="url(#logoPanel)" opacity=".9"/>
-              <rect x="21" width="9" height="7" rx="1.2" fill="url(#logoPanel)" opacity=".8"/>
-              <path d="M0 3.5h30M4.5 0v7M15 0v7M25.5 0v7" stroke="rgba(255,255,255,0.45)" stroke-width="1"/>
-            </g>
-          </svg>
-        </span>
-        <span class="logo__text">
-          <strong>GLOBAL SOLAR HUB</strong>
-          <small>Govt. Authorised State Vendor</small>
-        </span>
+        <img class="logo__img" src="/images/logo.jpg" alt="Global Solar Hub — Har Ghar Solar, Har Bill Zero" width="600" height="417" />
       </a>
       <nav class="nav" id="nav" aria-label="Primary">
         <a href="#solutions">Solutions</a>
@@ -95,7 +61,7 @@ app.innerHTML = `
       <div class="container hero__content">
         <p class="hero__badge"><span class="pulse-dot"></span> Govt. Authorised State Vendor · Hansi &amp; Julana</p>
         <p class="hero__brand">GLOBAL SOLAR HUB</p>
-        <h1>Smart solar for every rooftop in Hansi</h1>
+        <h1>Smart solar for every rooftop in Haryana</h1>
         <p class="hero__lead">
           PM सूर्य घर मुफ्त बिजली योजना · On-grid, off-grid &amp; hybrid systems at wholesale rates.
         </p>
@@ -344,7 +310,7 @@ app.innerHTML = `
       <div class="container message__inner reveal">
         <blockquote>
           <p>
-            Our vision is to make renewable energy accessible and affordable for every family in Hansi, Julana, and nearby areas.
+            Our vision is to make renewable energy accessible and affordable for every family in India.
             Quality products, honest pricing, and clear guidance — that is how we build lasting trust with our customers.
           </p>
           <footer>— Lovkesh Sain, Founder &amp; Managing Director</footer>
@@ -375,10 +341,10 @@ app.innerHTML = `
         </div>
         <div class="office-gallery">
           <figure class="office-gallery__main reveal media-frame">
-            <img src="/images/office-1.jpg" alt="Global Solar Hub consultation office with glass desk and client seating" />
+            <img src="/images/office-1.jpg" alt="Global Solar Hub office with glass desk, certificates and brand signage" />
           </figure>
           <figure class="office-gallery__side reveal reveal-delay-1 media-frame">
-            <img src="/images/office-2.jpg" alt="Modern Global Solar Hub office interior" />
+            <img src="/images/office-2.jpg" alt="Illuminated Global Solar Hub sign inside the office" />
           </figure>
           <figure class="office-gallery__side reveal reveal-delay-2 media-frame">
             <img src="/images/storefront-2.jpg" alt="Global Solar Hub storefront in Hansi" />
@@ -499,40 +465,7 @@ app.innerHTML = `
   <footer class="footer">
     <div class="container footer__inner">
       <div class="footer__brand">
-        <div class="footer__brand-row">
-          <span class="logo__mark logo__mark--sm" aria-hidden="true">
-            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <defs>
-                <linearGradient id="fBg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
-                  <stop stop-color="#14A855"/><stop offset="1" stop-color="#06532A"/>
-                </linearGradient>
-                <linearGradient id="fSun" x1="40" y1="8" x2="56" y2="28" gradientUnits="userSpaceOnUse">
-                  <stop stop-color="#FFE28A"/><stop offset="1" stop-color="#F0B429"/>
-                </linearGradient>
-                <linearGradient id="fPanel" x1="16" y1="38" x2="40" y2="54" gradientUnits="userSpaceOnUse">
-                  <stop stop-color="#7DD3FC"/><stop offset="1" stop-color="#0284C7"/>
-                </linearGradient>
-              </defs>
-              <rect width="64" height="64" rx="16" fill="url(#fBg)"/>
-              <circle cx="27" cy="33" r="17" fill="rgba(232,245,238,0.12)" stroke="#F4FFF8" stroke-width="2"/>
-              <ellipse cx="27" cy="33" rx="7.5" ry="17" stroke="#F4FFF8" stroke-width="1.5" opacity=".95"/>
-              <path d="M11 33h32" stroke="#F4FFF8" stroke-width="1.5" stroke-linecap="round"/>
-              <path d="M12.8 25.2h28.4M12.8 40.8h28.4" stroke="#F4FFF8" stroke-width="1.25" stroke-linecap="round" opacity=".8"/>
-              <circle cx="46" cy="18" r="7.5" fill="url(#fSun)"/>
-              <g stroke="#FFD764" stroke-width="2" stroke-linecap="round">
-                <path d="M46 6.5v2.8M46 26.7v2.8M34.5 18h2.8M54.7 18h2.8"/>
-                <path d="M37.8 9.8l2 2M52.2 24.2l2 2M52.2 9.8l-2 2M37.8 24.2l2-2"/>
-              </g>
-              <g transform="translate(17 41)">
-                <rect width="9" height="7" rx="1.2" fill="url(#fPanel)"/>
-                <rect x="10.5" width="9" height="7" rx="1.2" fill="url(#fPanel)" opacity=".9"/>
-                <rect x="21" width="9" height="7" rx="1.2" fill="url(#fPanel)" opacity=".8"/>
-                <path d="M0 3.5h30M4.5 0v7M15 0v7M25.5 0v7" stroke="rgba(255,255,255,0.45)" stroke-width="1"/>
-              </g>
-            </svg>
-          </span>
-          <strong>GLOBAL SOLAR HUB</strong>
-        </div>
+        <img class="footer__logo" src="/images/logo.jpg" alt="Global Solar Hub" width="600" height="417" loading="lazy" />
         <p>Govt. Authorised State Vendor · Hansi &amp; Julana, Haryana</p>
       </div>
       <div class="footer__meta">
